@@ -1,0 +1,6 @@
+{
+  "name": "Konsol",
+  "description": "Retro & Board Game Web Console containing Chess, Checkers, Domino, and Uno with real-time PvP, room keys, and spectating support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
